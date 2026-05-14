@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "novamira-[PROJECT-NAME]": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@automattic/mcp-wordpress-remote@latest"],
+      "env": {
+        "WP_API_URL": "https://YOUR-WORDPRESS-URL/wp-json/mcp/mcp-adapter-default-server",
+        "WP_API_USERNAME": "YOUR_WP_USERNAME",
+        "WP_API_PASSWORD": "YOUR_WP_APPLICATION_PASSWORD",
+        "NODE_TLS_REJECT_UNAUTHORIZED": "0"
+      }
+    }
+  }
+}

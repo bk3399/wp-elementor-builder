@@ -1,0 +1,45 @@
+# ─────────────────────────────────────────────
+# Client-specific generated files (never commit)
+# ─────────────────────────────────────────────
+CLIENT.md
+DESIGN.md
+.mcp.json
+
+# ─────────────────────────────────────────────
+# Generated copy (written by /content-writer)
+# ─────────────────────────────────────────────
+copy/*
+!copy/.gitkeep
+
+# ─────────────────────────────────────────────
+# Build artifacts (written during page builds)
+# ─────────────────────────────────────────────
+*.png
+*-data.json
+
+# Elementor JSON dumps — keep example files
+*.json
+!.mcp.json.example
+
+# ─────────────────────────────────────────────
+# WordPress core (if repo lives inside WP root)
+# ─────────────────────────────────────────────
+wp-admin/
+wp-includes/
+wp-content/
+license.txt
+readme.html
+wp-*.php
+xmlrpc.php
+index.php
+local-xdebuginfo.php
+
+# ─────────────────────────────────────────────
+# OS / editor
+# ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+node_modules/

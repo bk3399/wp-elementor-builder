@@ -1,0 +1,132 @@
+# CLIENT.md — [Client Name] Website
+
+> This file is the single source of truth for the entire build.
+> Every skill reads from it. Fill it out completely before running /setup or /orchestrate.
+> This file is gitignored — never commit it (it contains credentials and client-specific data).
+
+---
+
+## Project Metadata
+
+- **Client Name:**
+- **Client Prefix:** (2–3 char shorthand for widget IDs, e.g. "ac" for Acme Corp, "mb" for Main Street Bakery)
+- **Site URL:** (public-facing URL, e.g. https://example.com)
+- **WordPress URL:** (URL used by Novamira MCP — may differ from Site URL on local dev, e.g. https://mysite.local)
+- **MCP Server Name:** novamira-[project-name] (must match the key in .mcp.json)
+- **Local Dev Tool:** (Local by Flywheel / MAMP / Docker / Kinsta DevKit / other)
+- **Deployment Target:** (e.g. WP Engine, Kinsta, Hostinger, SiteGround)
+
+---
+
+## Brand Colors
+
+| Token | Hex | Usage |
+|---|---|---|
+| Primary | | CTAs, highlights, links, icon fills, eyebrow labels |
+| Secondary | | Warnings, urgency elements, trust badges (use sparingly) |
+| Accent | | Supporting icon highlights (use sparingly) |
+| White | #FFFFFF | Cards, modals, form backgrounds |
+| Off-White | | Page/section alternating background fill |
+| Dark | | Body copy, headings on light backgrounds |
+
+> Derived tokens (do not change — calculated from above):
+> - `body-muted`: Dark at 55% opacity on white — used for descriptions and subtext
+> - `border`: Dark at 10% opacity — used for card borders and dividers
+> - `primary-muted`: Primary at 12% opacity — used for icon widget backgrounds
+
+---
+
+## Typography
+
+| Role | Font Name | Weight(s) | Google Fonts URL |
+|---|---|---|---|
+| Headings (H1–H4) | | 600, 700 | |
+| Body / UI | | 400, 500 | |
+
+- Fallback stack: `'[Heading Font]', sans-serif` / `'[Body Font]', sans-serif`
+- Load via Elementor > Global Fonts
+
+---
+
+## Brand Voice
+
+- **Tone:** (e.g. "professional but approachable", "technical and direct", "warm and conversational")
+- **Target Audience:**
+- **Key Differentiators (3 max):**
+- **Competitors:**
+- **Words/phrases to avoid:**
+- **Words/phrases to emphasize:**
+
+---
+
+## Logo
+
+- **File path:** (relative to repo root, e.g. assets/logo.svg — or "TBD")
+- **Format:** (SVG preferred, PNG acceptable)
+- **Placement:** Header left, footer left
+
+---
+
+## Site Structure
+
+| Page | Slug | Purpose (1 sentence) | Primary Keyword |
+|---|---|---|---|
+| Home | / | | |
+
+> Add one row per page. Slugs must start with / and use hyphens (e.g. /about-us).
+
+---
+
+## Copy
+
+- **Client provided copy:** YES / NO
+- **Copy file location:** `copy/[filename]` (if client provided — paste or upload the file to the copy/ folder)
+- **If generating copy:**
+  - Tone notes:
+  - Audience pain points:
+  - Key messages (3):
+  - Any mandatory disclaimers or legal copy:
+
+---
+
+## Assets
+
+- **Illustration & image source:** Royalty-free sites browsed via Playwright CLI (SVGRepo, Storyset for illustrations; Unsplash, Pexels for photos) — sourced at build time, no manual selection needed
+- **Icon set:** Elementor native icons (Font Awesome 5 — already loaded)
+
+---
+
+## WordPress Configuration
+
+- **Novamira plugin active:** YES / NO
+- **Elementor version:** Free / Pro
+- **Active theme:** (run `wp theme list --status=active` or check wp-admin > Appearance > Themes)
+- **Required plugins:** Elementor, Novamira, [list any others]
+
+---
+
+## Template IDs — filled by /setup
+
+| Template | ID |
+|---|---|
+| Global Header | |
+| Global Footer | |
+| Homepage / Reference Page | |
+
+---
+
+## Post IDs — filled by /setup
+
+| Page | Slug | Post ID |
+|---|---|---|
+
+---
+
+## Build Log
+
+> /setup and /orchestrate append status notes here automatically.
+
+- [ ] /intake complete
+- [ ] /content-writer complete
+- [ ] /setup complete — pages created, IDs recorded
+- [ ] /orchestrate complete — all pages built and verified
