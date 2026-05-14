@@ -17,9 +17,10 @@ copy/*
 *.png
 *-data.json
 
-# Elementor JSON dumps — keep example files
+# Elementor JSON dumps — keep example files and Claude settings
 *.json
 !.mcp.json.example
+!.claude/settings.json
 
 # ─────────────────────────────────────────────
 # WordPress core (if repo lives inside WP root)
